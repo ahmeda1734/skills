@@ -1,6 +1,6 @@
 ---
 name: threejs-physics
-description: Use when things in a three.js scene should fall, collide, bounce, be pushed or walk on a level: Rapier bodies, colliders from models, fixed steps with smooth drawing, contact events, ground checks, a character controller. Not for jitter and tunnelling in any engine (`physics-tuning`). Arabic - سقوط وتصادم ودفع، شخصية تمشي وتصعد درج.
+description: Use when things in a three.js scene should fall, collide, bounce or be pushed, when friends steer one raft or car together, or physics runs on a server, with Rapier bodies, colliders from models, fixed steps, contacts, characters, ropes, cloth. Not for jitter and tunnelling in any engine (`physics-tuning`). Arabic - سقوط وتصادم ودفع، شخصية تمشي، طوف يدفعونه سوا، حبال.
 ---
 
 # three.js physics with Rapier
@@ -173,6 +173,12 @@ Bodies that come to rest fall asleep to save time. The addon's `setMeshVelocity(
 [`references/events-characters-crowds.md`](references/events-characters-crowds.md) has the code for
 these: knowing who touched whom, trigger zones, "is there ground under me", a character that climbs steps
 and pushes boxes, and hundreds of bodies in one draw call.
+
+## One craft for several players, server, ropes, cloth
+
+[`references/shared-craft-server-soft.md`](references/shared-craft-server-soft.md): a raft that floats and is steered by who
+pushes, what a room costs on the server, snapshots, ropes that hold or stretch, cloth, balloons, and what changed in 0.20
+and 0.21. Open it for any game in which friends move one thing together.
 
 ## Common Mistakes
 

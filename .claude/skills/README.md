@@ -109,7 +109,7 @@
 - **المجسّمات:** [جاهزة](threejs-gltf-loading/SKILL.md)، [مبنية بالكود](threejs-geometry/SKILL.md)، [تتحرك](threejs-animation/SKILL.md)
 - **الشكل:** [مواد وإضاءة](threejs-materials-lighting/SKILL.md)، [مؤثرات خاصة](threejs-shaders/SKILL.md)، [توهّج وضبابية على الصورة كلها](threejs-postprocessing/SKILL.md)
 - **اللمس والكتابة والصوت:** [ضغط وسحب](threejs-interaction/SKILL.md)، [كتابة عربية داخل المشهد](threejs-labels/SKILL.md)، [صوت من مكانه](threejs-audio/SKILL.md)
-- **[فيزياء](threejs-physics/SKILL.md):** يوگع، يصدم، يمشي
+- **[فيزياء](threejs-physics/SKILL.md):** يوگع، يصدم، يمشي، طوف يدفعونه الأصدقاء سوا، حبال وقماش
 - **[بلا تعليگ](threejs-performance/SKILL.md):** سريع على الموبايل
 - **نادراً نحتاجهن:** [حفظ وطباعة ثري دي](threejs-exporters/SKILL.md)، [نظارات](threejs-webxr/SKILL.md)، [داخل React](threejs-react-three-fiber/SKILL.md)
 

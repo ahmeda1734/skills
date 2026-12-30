@@ -119,7 +119,7 @@ For three.js. The scene first, the others when the work reaches them.
 - **Things** · المجسّمات: `threejs-gltf-loading` 2.9 ready models, `threejs-geometry` 2.1 built in code, `threejs-animation` 1.3
 - **How it looks** · الشكل: `threejs-materials-lighting` 3.1, `threejs-shaders` 2.3, `threejs-postprocessing` 2.0 (glow, blur)
 - **Touch, writing, sound** · لمس وكتابة وصوت: `threejs-interaction` 1.6, `threejs-labels` 1.6, `threejs-audio` 0.7
-- **Falling, bumping** · فيزياء: `threejs-physics` 2.4
+- **Falling, bumping, shared raft** · فيزياء: `threejs-physics` 2.5
 - **Smooth on phones** · بلا تعليگ: `threejs-performance` 2.5
 - **Seldom** · نادراً: `threejs-exporters` 1.5 (3D printing), `threejs-webxr` 1.5 (glasses), `threejs-react-three-fiber` 2.8
 

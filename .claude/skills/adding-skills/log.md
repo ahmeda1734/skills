@@ -7,6 +7,7 @@ top of their table. A skill that leaves the library keeps a row in the second ta
 
 | Source | Licence | Version here | Changed by us | Skills |
 |---|---|---|---|---|
+| [dimforge/rapier](https://github.com/dimforge/rapier), folder `bindings/typescript`; before that [dimforge/rapier.js](https://github.com/dimforge/rapier.js), given up at 0.19.3 | Apache 2.0, nothing copied | 0.21.0, 475caa3, 2026-10-10 | not a skill but the engine that `threejs-physics` already uses. Read, tried in Node, and told in our own words with our own code and measurements: page `references/shared-craft-server-soft.md` | in `threejs-physics` |
 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | MIT, `VIDEO-SKILLS-LICENSES` | d99fc1b, 2026-12-30 | read and held against the other three video libraries, then told in our own words with a program of our own. Of its 15 all but `model-showdown` | in `making-motion-graphics` |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache 2.0, `VIDEO-SKILLS-LICENSES` | 0.10.82, 43b7246, 2026-12-30 | the same: numbers for movement, story, seams, captions. Its program is not copied, `references/hyperframes.md` says when and how to call it | in `making-motion-graphics` and `editing-videos` |
 | [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) | MIT, `VIDEO-SKILLS-LICENSES` | 0.5.0, ec1047b, 2026-12-28 | the same: choosing the takes, pictures over the voice, sound. Without its program and `zernio-publish` | in `editing-videos` |

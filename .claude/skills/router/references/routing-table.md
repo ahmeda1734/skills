@@ -94,7 +94,7 @@ part of the work comes up.
 | `threejs-postprocessing` | bloom, blur, outline, grain, pixel look, ambient occlusion, `EffectComposer`, `RenderPipeline`, jagged edges after effects |
 | `threejs-shaders` | `ShaderMaterial`, `onBeforeCompile`, TSL, colours darker than the rest, instances on one spot, GLSL to WebGPU |
 | `threejs-performance` | slow, hot, stutters, `renderer.info`, draw calls, memory grows, first shot freezes, thousands of particles |
-| `threejs-physics` | Rapier: fall, collide, push, walk on a level, colliders from models, contact events, ground check, character controller, crowds |
+| `threejs-physics` | Rapier: fall, collide, push, walk on a level, colliders from models, contact events, ground check, character controller, crowds, a craft several players push, buoyancy, ropes, cloth, soft bodies, physics on the server |
 | `threejs-audio` | sound from its place, distance, overlapping shots and steps, long music, silent until a tap |
 | `threejs-exporters` | save as GLB, STL for 3D printing, USDZ for AR on the iPhone, a sharp picture of the scene |
 | `threejs-webxr` | VR headset, AR on Android, session buttons, controllers, hands, placing on real surfaces, testing without a headset |
