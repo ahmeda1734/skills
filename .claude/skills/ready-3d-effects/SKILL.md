@@ -1,6 +1,6 @@
 ---
 name: ready-3d-effects
-description: Use when a three.js game or page needs finished water, snow, fireworks, an explosion, shield, sword slash, lightning, portal or target ring, or a hit that looks weak. Not for pixel art (`pixelfx`), shake and freeze (`game-feel`) or writing a shader from nothing (`threejs-shaders`). Arabic - مؤثرات جاهزة 3D، ماي، ثلج، ألعاب نارية، انفجار، درع، برق.
+description: Use when a three.js game or page needs finished water, snow, fireworks, smoke, an explosion, shield, sword slash, lightning, portal or target ring, or a hit that looks weak. Not for pixel art (`pixelfx`), shake and freeze (`game-feel`) or writing a shader from nothing (`threejs-shaders`). Arabic - مؤثرات جاهزة 3D، ماي، ثلج، دخان، ألعاب نارية، انفجار، درع، برق.
 ---
 
 # Ready 3D effects
@@ -12,6 +12,7 @@ Running code for three.js r188, taken into a project as it is and then changed. 
 | `labs/water` | a pond with waves, splashes, a floating ball, stones; nine looks: Realistic, Cel-shaded, Ukiyo-e, Pixelated, Bioluminescent, Synthwave, Lava, Ice, Swamp | 3.6 MB, of it 3.5 MB photographed stones | heavy: try on the real one |
 | `labs/snow` | powder that sparkles, keeps footprints and fills again, spruces, mountains, five lights | 0.3 MB | `?quality=phone` |
 | `labs/fireworks` | twelve layers of a night show over water, shells of many kinds, names written in the sky | 0.2 MB | `?quality=phone` |
+| `smoke` | soft clouds on five sheets: `fart` (green), `puff` (white), `black`, `explosion`, `flash` | 0.9 MB | yes |
 | `hits` | blast, shield, slash, lightning, portal, target ring for a game | 0.08 MB | `phone: true` |
 
 `labs` is [dxu/wobble-fx](https://github.com/dxu/wobble-fx) at e0d4f9c, 2026-12-29, MIT ([labs/LICENSES.txt](labs/LICENSES.txt),
@@ -51,6 +52,26 @@ hits.resize();
 - Glow: `UnrealBloomPass(size, 0.35, 0.28, 1.05)`. From 1.05 on, only the hot core glows and not the whole scene.
 - The full-screen flash comes at most once in 0.4 seconds, because more than three a second can hurt people. Keep that.
 - An own hit, its beats and its limits: [hits/DESIGN.md](hits/DESIGN.md). The shake and the freeze: `game-feel`.
+
+## Smoke
+
+`fart`, `explosion` and `flash` hold 3 × 3 clouds, `puff` and `black` 5 × 5. By Kenney, CC0. Each cloud of a puff takes
+another cell, grows, rises and fades:
+
+```js
+const sheet = new THREE.TextureLoader().load('smoke/fart.webp'), across = 3;
+sheet.colorSpace = THREE.SRGBColorSpace;
+function cloud(position) {
+  const map = sheet.clone(), i = Math.floor(Math.random() * across * across);
+  map.repeat.setScalar(1 / across);
+  map.offset.set((i % across) / across, Math.floor(i / across) / across);
+  const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map, transparent: true, depthWrite: false, rotation: Math.random() * 6 }));
+  sprite.position.copy(position);
+  return sprite;   // per frame: scale up, position.y up, material.opacity down; at the end material.dispose() and map.dispose()
+}
+```
+
+Eight to twelve clouds make a good puff. More than about 60 at once: one `InstancedMesh` instead of sprites.
 
 ## A lab in the game
 

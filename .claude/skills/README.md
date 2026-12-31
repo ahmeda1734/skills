@@ -35,6 +35,7 @@
   - موسيقى: نبض هادي، خطر قريب، هلع
   - مؤثرات: إطلاقة تخوّف، دگة گلب، سكوت قبل الضربة
 - **[أوركسترا](composing-game-music/SKILL.md):** ملحمي، مهيب، هادي، معركة
+- **[جاهزة ومسجّلة](ready-sounds/SKILL.md):** ١٥٣ صوت مجاني: فارت، طشّة ماي، مطر، سلايم، ضربة، تكسير جام وخشب، انفجار، إطلاقة
 - **[ترتيب الصوت](audio-design/SKILL.md):** علوّ كل صوت، وموسيقى تتغير ويه اللعب
 
 ## قسم الشكل والرسم
@@ -111,7 +112,7 @@
   - [صخور](ready-3d-models/README.md#صخور)، [جبال](ready-3d-models/README.md#جبال)، [أرض وأنهار](ready-3d-models/README.md#أرض-وأنهار)
   - [تخييم](ready-3d-models/README.md#تخييم)، [جسور وأسوار وتماثيل](ready-3d-models/README.md#جسور-وأسوار-وتماثيل)، [ميناء](ready-3d-models/README.md#ميناء)
 - **[مؤثرات](ready-3d-effects/README.md)** ([صفحة كلود](ready-3d-effects/SKILL.md))
-  - [ماي بتسع أشكال](ready-3d-effects/README.md#ماي-بتسع-أشكال)، [ثلج](ready-3d-effects/README.md#ثلج)، [ألعاب نارية](ready-3d-effects/README.md#ألعاب-نارية)
+  - [ماي بتسع أشكال](ready-3d-effects/README.md#ماي-بتسع-أشكال)، [ثلج](ready-3d-effects/README.md#ثلج)، [ألعاب نارية](ready-3d-effects/README.md#ألعاب-نارية)، [دخان](ready-3d-effects/README.md#دخان)
   - [ضربات اللعب](ready-3d-effects/README.md#ضربات-اللعب): انفجار، درع، ضربة سيف، برق، بوابة
 
 # ثري دي بالمتصفح

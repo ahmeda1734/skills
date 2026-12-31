@@ -1,0 +1,11 @@
+All sounds are CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/  No credit needed.
+
+rubberduck on OpenGameArt
+  40 CC0 water / splash / slime SFX   https://opengameart.org/comment/82442   splash, slime, bubble, loops (water, bubbles, rain)
+  25 CC0 bang / firework SFX          https://opengameart.org/node/92774      bang, cannon, firework, shot, loops/fireworks
+  75 CC0 breaking / falling / hit sfx https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+                                      breaking, falling, glass, hit, metal, misc, rock, wood
+LFA on OpenGameArt
+  Gastric Distress                    https://opengameart.org/content/gastric-distress   fart (one recording, cut into 13)
+
+Taken on 2026-12-31. Changed: one channel, silence cut, loudness evened, loops lengthened by 0.1 s on both sides, MP3.
