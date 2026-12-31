@@ -101,6 +101,19 @@
   - حركات جاهزة: ١٦ حركة، وطرق النقل من مشهد لمشهد
 - **[فيلم قصير بستايل رسم](lemo-opuscar/SKILL.md)**
 
+# تصاميم جاهزة 3D
+
+كلهن مجانيات، وبكل صفحة صورهن.
+
+- **[مجسّمات](ready-3d-models/README.md):** ٣٨٧ مجسّم ([صفحة كلود](ready-3d-models/SKILL.md))
+  - [حيوانات](ready-3d-models/README.md#حيوانات) يمشن ويركضن، و[قوارب وسفن](ready-3d-models/README.md#قوارب-وسفن)
+  - [خضار وزرع](ready-3d-models/README.md#خضار-وزرع)، [أشجار](ready-3d-models/README.md#أشجار)، [ورد وحشيش](ready-3d-models/README.md#ورد-وحشيش)
+  - [صخور](ready-3d-models/README.md#صخور)، [جبال](ready-3d-models/README.md#جبال)، [أرض وأنهار](ready-3d-models/README.md#أرض-وأنهار)
+  - [تخييم](ready-3d-models/README.md#تخييم)، [جسور وأسوار وتماثيل](ready-3d-models/README.md#جسور-وأسوار-وتماثيل)، [ميناء](ready-3d-models/README.md#ميناء)
+- **[مؤثرات](ready-3d-effects/README.md)** ([صفحة كلود](ready-3d-effects/SKILL.md))
+  - [ماي بتسع أشكال](ready-3d-effects/README.md#ماي-بتسع-أشكال)، [ثلج](ready-3d-effects/README.md#ثلج)، [ألعاب نارية](ready-3d-effects/README.md#ألعاب-نارية)
+  - [ضربات اللعب](ready-3d-effects/README.md#ضربات-اللعب): انفجار، درع، ضربة سيف، برق، بوابة
+
 # ثري دي بالمتصفح
 
 للألعاب والصفحات المعمولة بمحرك three.js.

@@ -97,6 +97,9 @@ renderer.setAnimationLoop(animate);
 
 ## Common Mistakes
 
+- **The whole picture turns black, for a moment or for good, only with bloom on** → one pixel of an own shader is NaN, and the blur spreads it over everything. `pow(x, p)` of a negative number is NaN, even `pow(x, 2.0)`, and so is `normalize` of a zero vector: write `x * x`, `pow(max(x, 0.0001), p)`, `normalize(v + 1e-5)`, `a / max(b, 0.0001)`.
+- **`GL_INVALID_OPERATION: Feedback loop`** → a mesh reads the texture that is being drawn into, mostly the depth of the scene for soft smoke. Hide those meshes (`group.visible = false`) while that texture is filled.
+
 - `composer.addPass(new ShaderPass(GammaCorrectionShader))` → `composer.addPass(new OutputPass())`: GammaCorrectionShader was removed in r188; OutputPass applies renderer tone mapping, exposure and output color space and ends every chain; only passes that need sRGB input, such as FXAAPass, follow it.
 - `composer.addPass(new SSAOPass(scene, camera, width, height))` → `scenePass.contextNode = builtinAOContext(ao(depthNode, normalNode, camera).getTextureNode().sample(screenUV).r)`: SSAOPass, SAOPass and GTAOPass were removed in r188, and SSRPass with them; the TSL replacements run under WebGPURenderer, and WebGLRenderer needs a baked aoMap or the n8ao package.
 - `composer.addPass(new TAARenderPass(scene, camera))` → `composer.addPass(new SSAARenderPass(scene, camera))`: TAARenderPass was removed in r188; under WebGPURenderer the TSL traa() is the temporal option.

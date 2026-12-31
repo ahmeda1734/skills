@@ -3,7 +3,7 @@ name: router
 description: >-
   Use when starting any task in this repository, game or not, and again when the step changes, before opening
   another skill. The library of all skills on one page: what to read at the start, then sections for sounds, look, words,
-  play, online, websites and apps, computer programs, video and montage, 3D in the browser and engines, each with its
+  play, online, websites and apps, computer programs, video and montage, ready 3D designs, 3D in the browser and engines, each with its
   styles and prices.
 ---
 
@@ -18,7 +18,7 @@ Every skill stands here once, under the work it serves. Only what the present st
    opened when the work reaches them.
 4. **New step, new look.** This page and the skills already opened are still in the conversation.
 
-The number after a name is its price in thousands of tokens; all of them together cost 257. Asked to look through all the
+The number after a name is its price in thousands of tokens; all of them together cost 260. Asked to look through all the
 skills? This page is that look: open those that serve the task.
 
 # Read at the start · بالبداية
@@ -111,6 +111,12 @@ small change needs none.
   cover; 16 ready changes; MP4, GIF, or clear over a video
 - **A film in an art style** · فيلم قصير بستايل رسم: `lemo-opuscar` 0.6
 
+# Ready 3D designs · تصاميم جاهزة 3D
+
+- **Models** · مجسّمات: `ready-3d-models` 1.2. 387 free files: animals that move, vegetables, trees, flowers, rocks, cliffs,
+  ground, bridges, camp, boats. New packs go in here
+- **Effects** · مؤثرات: `ready-3d-effects` 1.1. Water in nine looks, snow, fireworks; blast, shield, slash, lightning, portal
+
 # 3D in the browser · ثري دي بالمتصفح
 
 For three.js. The scene first, the others when the work reaches them.
@@ -130,17 +136,9 @@ For three.js. The scene first, the others when the work reaches them.
 
 # Store room: engines · المخزن
 
-Closed until the project itself is made in one of them. Then read [engines](references/engines.md), and in
+Closed until the project itself is made in one of them: Godot, Unity, Unreal, Roblox, Phaser, PixiJS, Bevy, Defold,
+Ebitengine, LÖVE, pygame. Then read [engines](references/engines.md), and in
 [the full table](references/routing-table.md) only the part of that engine.
-
-| Engine | Seen in the project | Skills |
-|---|---|---|
-| Godot | `project.godot` | 16, `godot-…` |
-| Unity | `Assets/` and `ProjectSettings/` | 9, `unity-…` |
-| Unreal | `*.uproject` | 6, `unreal-…` |
-| Roblox | `*.rbxl`, `*.rbxlx`, Rojo | 8, `roblox-…` |
-| Phaser, PixiJS | the import in the code | `phaser-core` 3.2, `phaser-arcade-physics` 2.3, `pixijs-rendering` 3.1 |
-| Others | their own files | `bevy-ecs`, `defold-core`, `ebitengine-game`, `love2d-core`, `pygame-core` |
 
 # Care of the library · إدارة المكتبة
 

@@ -172,6 +172,9 @@ The output needs `setMeshoptDecoder` (Pattern 4).
 - **Model loads but nothing shows** → PBR materials with no light or environment (see
   `threejs-materials-lighting`), or the scale is off by 100 (a centimetre export). Log the
   bounding box from Pattern 1.
+- **One pack is dark grey or black while other models are fine** → its materials leave `metallicFactor` out, and then glTF
+  means 1, bare metal. Washed-out colours: the maker wrote screen colours where glTF wants linear ones. Both are repaired in
+  the file by `ready-3d-models/scripts/models.py fix`, with `--srgb` for the second.
 - **`gltf` is undefined outside the callback** → `load` is asynchronous. Use `loadAsync`,
   or assign shared references inside the callback.
 - **Animation never moves** → `mixer.update` is not called each frame, it is given

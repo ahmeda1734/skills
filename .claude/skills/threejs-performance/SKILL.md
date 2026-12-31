@@ -37,6 +37,17 @@ Details worth knowing when reading these:
 
 `Timer` gives the frame interval; average it over a second of frames, single frames jitter too much to compare. The interval never drops below one display refresh (16.7 ms at 60 Hz), so it shows dropped frames but not headroom; time the CPU side of the frame with `performance.now()` around the work.
 
+**Where to begin.** Numbers for the worst moment of play, from threejs-game-skills (def2d5b, MIT,
+`../ready-3d-effects/hits/LICENSE.txt`). A start and no law: what counts is a real phone that stays cool.
+
+| | PC | Phone |
+|---|---|---|
+| draw calls, `info.render.calls` | 300 | 150 |
+| triangles | 750 000 | 300 000 |
+| textures, and their memory | 60, 256 MB | 40, 128 MB |
+| lights with shadow, size of the map | 2, 2048 | 1, 1024 |
+| effects over the picture, besides scene and output | 2 | 0 or 1 |
+
 ## Draw Calls
 
 Each visible mesh queues one draw call, or one per geometry group when the material is an array, and two settings multiply that: a `transparent` material with `side: THREE.DoubleSide` draws each mesh twice, back faces then front faces (`forceSinglePass: true` makes it one), and while any MeshPhysicalMaterial with `transmission` above 0 is in view, every opaque object is drawn a second time into the transmission buffer. Without those two, a thousand single-material meshes is a thousand draw calls; `info.render.calls` is the number to watch. The classic reducers:

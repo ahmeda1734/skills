@@ -1,0 +1,19 @@
+Every model here is CC0 1.0 (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/
+Free for private and commercial use, no credit needed. If you want to give it: «Models by Kenney (kenney.nl) and Quaternius».
+
+Kenney, www.kenney.nl
+  Nature Kit 2.1, 29-04-2020        trees, vegetables, flowers-grass, rocks, cliffs, ground, bridges-fences, camp
+    https://kenney.nl/assets/nature-kit, taken from the maker's page on https://opengameart.org/content/nature-kit
+    changed: base colours made linear, metal off, an unused extension removed, sorted into sections
+  Watercraft Pack 2.0, 17-04-2024   boats, harbour
+    https://kenney-assets.itch.io/watercraft-kit, taken from the maker's upload on opengameart.org
+    changed: the colour picture packed into each file, sorted into sections
+
+Quaternius, https://quaternius.com
+  Farm Animals                      animals: cow, horse, llama, pig, pug, sheep, zebra
+    https://quaternius.itch.io/lowpoly-animated-animals, taken from the maker's upload on opengameart.org
+  Animal Pack Vol. 2                animals: cat, dog, eagle, piranha, wolf
+    taken from the maker's upload on opengameart.org
+    changed in both: made from the Blender files, real metres, feet on the ground, noses towards +Z
+
+The models were taken on 2026-12-30. The scripts beside them are own work of this library.

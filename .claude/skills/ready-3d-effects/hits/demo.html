@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six ready hits</title>
+<style>html,body{margin:0;height:100%;background:#0b1a22;overflow:hidden}canvas{display:block}nav{position:fixed;inset:auto 0 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:12px 12px calc(12px + env(safe-area-inset-bottom))}button{font:600 15px system-ui;padding:10px 16px;border:0;border-radius:99px;background:#e6fbf9;color:#0b4a50}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}</script></head>
+<body><nav></nav><script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { createHits } from './hits.js';
+
+const renderer = new THREE.WebGLRenderer({ antialias: false });
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+document.body.append(renderer.domElement);
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(42, 1, 0.1, 160);
+scene.background = new THREE.Color('#3b8b98');
+scene.add(new THREE.HemisphereLight('#cfeef2', '#33424a', 1.6));
+const sun = new THREE.DirectionalLight('#fff1d8', 2.2); sun.position.set(4, 8, 5); scene.add(sun);
+const floor = new THREE.Mesh(new THREE.CircleGeometry(14, 64).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#3a7f86', roughness: 0.95 }));
+const post = new THREE.Mesh(new THREE.CapsuleGeometry(0.45, 1.1, 6, 16), new THREE.MeshStandardMaterial({ color: '#f0b45a', roughness: 0.8 }));
+post.position.y = 1; scene.add(floor, post);
+
+const hits = createHits({ renderer, scene, camera, calm: matchMedia('(prefers-reduced-motion: reduce)').matches });
+const composer = new EffectComposer(renderer);
+const bloom = new UnrealBloomPass(new THREE.Vector2(), 0.35, 0.28, 1.05);
+composer.addPass(new RenderPass(scene, camera)); composer.addPass(bloom); composer.addPass(new OutputPass()); composer.addPass(hits.pass);
+
+function resize() {
+  const ratio = Math.min(devicePixelRatio, 1.5);
+  renderer.setPixelRatio(ratio); renderer.setSize(innerWidth, innerHeight);
+  composer.setPixelRatio(ratio); composer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight; camera.position.set(0, 4.4, camera.aspect > 1 ? 9.5 : 15); camera.lookAt(0, 1.2, 0); camera.updateProjectionMatrix();
+  hits.resize();
+}
+addEventListener('resize', resize); resize();
+
+const at = new THREE.Vector3(0, 0, 0), from = new THREE.Vector3(-4.5, 3.2, 0.5), to = new THREE.Vector3(0, 1.2, 0);
+const show = { shield: () => hits.shield(at), blast: () => hits.blast(at), slash: () => hits.slash(to), lightning: () => hits.lightning(from, to), portal: () => hits.portal(at), target: () => hits.target(at) };
+for (const [name, go] of Object.entries(show)) { const b = document.createElement('button'); b.textContent = name; b.onclick = go; document.querySelector('nav').append(b); }
+
+const step = seconds => { hits.update(seconds); hits.depth(); composer.render(); };
+const timer = new THREE.Timer();
+Object.assign(window, { hits, show, scene, camera, renderer });   // to try things in the console
+const only = new URLSearchParams(location.search).get('still');   // ?still=blast,0.4 stops there, for a picture
+if (only) { const [name, t] = only.split(','); show[name](); for (let i = 0; i < Math.round(+t * 60); i++) hits.update(1 / 60); step(0); window.ready = true; }
+else renderer.setAnimationLoop(() => { timer.update(); step(Math.min(timer.getDelta(), 0.05)); window.ready = true; });
+</script></body></html>
