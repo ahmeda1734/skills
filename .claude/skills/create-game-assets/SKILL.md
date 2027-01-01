@@ -200,6 +200,8 @@ technical checks plus an in-engine or native-scale visual inspection.
   `references/three-d-pipeline.md`.
 - For licenses, generated-media records, and provenance, read
   `references/provenance.md`.
+- For a character's animation frames taken out of an AI video (the first picture, what every video request
+  says, the background colour to key away), read `references/sprites-from-video.md`.
 
 ## Related skills
 

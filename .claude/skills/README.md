@@ -48,6 +48,7 @@
 - **[رسومات وأيقونات](create-game-assets/SKILL.md)**
 - **[شاشات اللعبة](game-ui-ux/SKILL.md):** قوائم وأزرار تضبط على كل موبايل
 - **[شيدر](shader-programming/SKILL.md):** ذوبان، حدود، توهّج
+- **[تصميم مؤثر](designing-game-effects/SKILL.md):** ضربة وانفجار وسحر يبينن صدگ مو ملصق
 
 ## قسم الكلام
 

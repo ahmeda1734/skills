@@ -9,7 +9,7 @@ description: >-
 
 # The library · مكتبة السكلز
 
-Every skill stands here once, under the work it serves. Only what the present step needs is opened.
+Each skill stands once, under the work it serves. Open only what the step needs.
 
 1. **Say the goal of the step** to yourself in a few words, then go to the section that serves it.
 2. **Take the one skill whose line answers that goal.** A second one only for a problem the first leaves open; none, when
@@ -18,7 +18,7 @@ Every skill stands here once, under the work it serves. Only what the present st
    opened when the work reaches them.
 4. **New step, new look.** This page and the skills already opened are still in the conversation.
 
-The number after a name is its price in thousands of tokens; all of them together cost 260. Asked to look through all the
+The number after a name is its price in thousands of tokens; all of them together cost 262. Asked to look through all the
 skills? This page is that look: open those that serve the task.
 
 # Read at the start · بالبداية
@@ -115,8 +115,8 @@ small change needs none.
 # Ready 3D designs · تصاميم جاهزة 3D
 
 - **Models** · مجسّمات: `ready-3d-models` 1.2. 387 free: animals that move, vegetables, trees, flowers, rocks, ground,
-  camp, boats. New packs go in here
-- **Effects** · مؤثرات: `ready-3d-effects` 1.3. Water in nine looks, snow, fireworks, smoke; blast, shield, slash, lightning
+  camp, boats
+- **Effects** · مؤثرات: `ready-3d-effects` 1.3: nine waters, snow, fireworks, smoke, blast, shield, slash, lightning. Your own: `designing-game-effects` 1.3
 
 # 3D in the browser · ثري دي بالمتصفح
 

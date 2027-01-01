@@ -20,6 +20,11 @@ anybody ([where each came from](LICENSES.txt)). What each looks like: `previews/
 | `camp` | 12 | tents, campfires, beds, canoe |
 | `boats`, `harbour` | 33, 13 | rowing, sail, speed, fishing, tug and house boats, liner, cargo and ghost ship; buoys, containers, ramps, gates |
 
+No people among them. For a person-like figure that moves, three.js carries `RobotExpressive.glb` (CC0, by Tomás Laulhé,
+changed by Don McCurdy, 0.5 MB, 14 clips such as idle, walking, running, jump, wave, dance, death): copy it from
+`https://raw.githubusercontent.com/mrdoob/three.js/r188/examples/models/gltf/RobotExpressive/RobotExpressive.glb`.
+`Soldier.glb` and `Xbot.glb` from the same place come from Mixamo and are not CC0.
+
 ## Take one
 
 ```bash
