@@ -32,6 +32,7 @@ top of their table. A skill that leaves the library keeps a row in the second ta
 | [pantheon-org/tekhne](https://github.com/pantheon-org/tekhne) | MIT | c8416e9, still the newest for it on 2026-12-30 | no `allowed-tools`, two examples corrected | `colyseus-multiplayer` |
 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | MIT | 5294518, 2026-11-12 | –. Its section 5 offers to publish the game on its maker's site and installs a program for that: nothing for us without the person's yes | `pixelfx` |
 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | code MIT, texts CC BY-NC 4.0 (free, not for sale); films made with it are ours | 439b98a, 2026-11-26 | –. At each use it fetches the newest library of its maker and follows it. The one of 439b98a was looked through: nothing harmful. To stay with that one, clone it at this commit and name the folder in `LEMO_OPUSCAR_HOME`. Its styles marked ✦ want an image generator of the person's own, which can cost money | `lemo-opuscar` |
+| [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) (`frame-capture`, `site-check`, `alpha-cutout`, the reader of `render-reel`) | MIT, `LICENSE-OPEN3D.txt` in each of the three folders | 964 stars, abb53d2, 2026-11-30 | `record.py`, `serve.py`, `study_reference.py`, `check.py`, `key.py`, `alpha-video.js` unchanged, their pages told short in our words; the shadow-pass trap of `threejs-scene` told for r188 and tried; one money trap of `motion-assets`. Tried here with Chromium; WebKit could not be installed, so `--browser webkit` is untried | in `making-motion-graphics`, `web-game-playtest`, `create-game-assets`, `threejs-shaders` |
 
 ## Outside
 
@@ -65,6 +66,10 @@ top of their table. A skill that leaves the library keeps a row in the second ta
 | The program of [impeccable](https://github.com/pbakaus/impeccable): launcher, engine, hooks, live mode | 2027-01-01 | downloads a compiled engine that cannot be read and runs it at session start, after every edit and at the end of a turn |
 | [rebelytics task-observer](https://github.com/rebelytics/one-skill-to-rule-them-all) as a skill | 2027-01-01 | asks to be opened before the first tool call of every session (a page of about 10,000 tokens), keeps its own logs and stages changes to skills; this library already takes lessons into the skill of the job |
 | [vercel-labs find-skills](https://github.com/vercel-labs/skills) as a skill | 2027-01-01 | installs into the machine without this library's check; its search is now one line in `adding-skills` |
+| `cursor-rig`, `exploded-view`, `scroll-film`, `motion-assets` of [open-3d-skills](https://github.com/Moh4696/open-3d-skills) | 2027-01-01 | wait: jobs nobody here has yet (a head that follows the mouse, a machine taken apart, a film moved by scrolling). The first and the last two need paid picture and video models |
+| `threejs-scene`, the looks and kit of `render-reel`, `compare.py`, `plate.py` of the same | 2027-01-01 | `threejs-*` have the job; one fixed look; two extras nobody asked for |
+| [iart-ai/webgl-animation-skills](https://github.com/iart-ai/webgl-animation-skills) (`particle-system`, `shader-glsl`, `threejs-animation`), MIT, 104 stars, e4430a8 | 2027-01-01 | `threejs-animation`, `threejs-shaders`, `shader-programming`, `threejs-performance` and `designing-game-effects` have the jobs; the rest is general knowledge |
+| [codewithsiddique-04/3d-video-studio](https://github.com/codewithsiddique-04/3d-video-studio), 28 stars, f26f4d7 | 2027-01-01 | no licence, so its text cannot stand in a public repository. One fixed format (a made-up origin story as a 3D cartoon Short); its voice needs a Cartesia account |
 
 ## Looks over the whole library
 

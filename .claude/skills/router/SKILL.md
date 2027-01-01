@@ -36,7 +36,7 @@ small change needs none.
 
 - **Rules, scores, money, saves: what must not come out wrong** · فحص قبل الشغل: `test-driven-development` 2.4
 - **Something is broken and nobody knows why** · غلط ما ينعرف سببه: `systematic-debugging` 2.4
-- **People will press it or play it, and you are about to say it is done** · تجربة بمتصفح حقيقي: `web-game-playtest` 1.3
+- **People will press it or play it, and you are about to say it is done** · تجربة بمتصفح حقيقي: `web-game-playtest` 1.6
 
 # Phone games · ألعاب الموبايل
 
@@ -59,7 +59,7 @@ small change needs none.
 - **Pixel** · بكسل: `pixelfx` 2.8. 244 ready effects: fire, water, lightning, explosions, hits, weather. Its
   section 5 is an advertisement of its maker: skip it
 - **Light and mood of a scene** · إضاءة وجو: `game-visuals` 1.3
-- **Sheets of art** · رسومات وأيقونات: `create-game-assets` 3.2. Style guide, sprites, textures, icons
+- **Sheets of art** · رسومات وأيقونات: `create-game-assets` 3.2. Style guide, sprites, textures, icons, cut-outs
 - **Screens of a game** · شاشات اللعبة: `game-ui-ux` 2.7. Menus, health bars, small phones, safe edges
 - **Effects on the graphics card** · شيدر: `shader-programming` 2.4. Dissolve, outline, glow
 
@@ -109,7 +109,7 @@ small change needs none.
 - **Filmed video** · مونتاج: `editing-videos` 1.2. The best of a long talk, upright for TikTok and Reels, Arabic captions word
   by word, pictures over the voice, clean sound
 - **Motion graphics** · موشن جرافيك: `making-motion-graphics` 1.4. Titles, logo, charts, explainer, launch film, looping
-  cover; 16 ready changes; MP4, GIF, or clear over a video
+  cover; 16 ready changes; MP4, GIF, or clear over a video; films a page
 - **A film in an art style** · فيلم قصير بستايل رسم: `lemo-opuscar` 0.6
 
 # Ready 3D designs · تصاميم جاهزة 3D

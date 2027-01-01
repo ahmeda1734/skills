@@ -1,6 +1,6 @@
 ---
 name: making-motion-graphics
-description: Use when a video is to be made from code, not filmed - titles, a moving logo, a chart or number, an explainer, a launch film, a looping cover, words in motion. Not for cutting filmed video (`editing-videos`) or a film in an art style (`lemo-opuscar`). Arabic - موشن جرافيك، مقدمة، شعار يتحرك، فيديو شرح.
+description: Use when a video is to be made from code, not filmed - titles, moving logo, chart, explainer, launch film, looping cover, a clip of a web page or game, or in the manner of a reference reel. Not for cutting filmed video (`editing-videos`) or an art-style film (`lemo-opuscar`). Arabic - موشن جرافيك، تسجيل صفحة.
 ---
 
 # Motion graphics
@@ -52,6 +52,9 @@ Moments are drawn in any order and by four pages at once. So nothing may depend 
 animation, `chance(i)` from the starter instead of `Math.random()`. Fonts, pictures and libraries lie beside the page. A
 canvas or three.js scene works the same way (tried): move it in `seek`, then draw it. GSAP: a paused timeline and
 `timeline.seek(t)`.
+
+A page or game that was never written for this is filmed as it is, and a reel somebody liked is read frame by frame:
+[recording](references/recording.md).
 
 ## What makes it good
 

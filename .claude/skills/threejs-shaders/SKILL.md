@@ -80,6 +80,10 @@ Injection points in the built-in shaders: vertex `#include <begin_vertex>` (decl
 
 If `onBeforeCompile` produces different shaders for different materials (for example depending on `material.userData` values), also define `material.customProgramCacheKey()` returning a distinct string per variant, or the renderer reuses one cached program for all of them.
 
+**A patch that moves vertices leaves the shadow where it was** (tried with r188): the shadow pass draws with its own
+material. Give the mesh the same patch there too: `const d = new THREE.MeshDepthMaterial(); d.onBeforeCompile = move;
+mesh.customDepthMaterial = d`. A point light uses `customDistanceMaterial` with a `MeshDistanceMaterial`.
+
 ## Shader Chunks
 
 Only use chunk keys that exist in this release (log `Object.keys(THREE.ShaderChunk)` to check): there is no `output_fragment` chunk — the final output chunk is `opaque_fragment`.

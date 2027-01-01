@@ -1,11 +1,10 @@
 ---
 name: web-game-playtest
 description: >
-  Playtests a browser game through real inputs and verifies the result with screenshots,
-  game state and browser errors. Use for a playable web build, a canvas smoke test, an
-  automated game replay or checking a mobile tap, score or restart in Playwright. Not for
-  building a whole game (game-loop), ordinary website QA or fixing Phaser physics
-  (phaser-arcade-physics).
+  Use when a browser game or an animated or 3D page must be tried before anyone gets it: real
+  inputs in Playwright, screenshots, game state, errors, every screen width, Safari's engine.
+  Not for building a whole game (game-loop) or fixing Phaser physics (phaser-arcade-physics).
+  Arabic - تجربة اللعبة بالمتصفح وعلى الموبايل.
 ---
 
 # Browser game playtesting
@@ -71,6 +70,26 @@ values and keys to the actual game. Each output directory must be new.
 For canvas coordinates, continuous gestures, state hooks or CI read
 [browser plans](references/browser-plans.md). Add `--video` to inspect movement between
 captures in a silent WebM. Use the project's tests for multitouch, iframes or pointer lock.
+
+## Every screen width, and Safari's engine
+
+The plan above plays one road. `scripts/check.py` looks at the page: laptop, tablet and phone, errors, failed
+requests, a blank canvas, sideways overflow, a reduced-motion pass, frame time, and one contact sheet. It is from
+[open-3d-skills](https://github.com/Moh4696/open-3d-skills) (abb53d2, 2026-11-30, MIT, `LICENSE-OPEN3D.txt`),
+unchanged. Needs `pip install playwright pillow`.
+
+```bash
+python3 scripts/check.py http://127.0.0.1:8000/ --out shots --widths 1440,768,390 --browser both \
+  --ready "window.__ready === true" --scroll-steps 5 --query "level=1" "level=2"
+```
+
+- Exit 1: some shot has an error, a blank canvas or overflow. Open `sheet.jpg` even at 0, and look for a cropped
+  subject, unreadable text and controls under the thumb or the home bar.
+- `--browser both` needs `python3 -m playwright install webkit`. Some cloud sessions block that download: then
+  run Chromium alone and say that Safari was not checked.
+- A page without `<meta name="viewport">` gives a shrunken desktop as its phone shot, and the blank test misses.
+- `llvmpipe` or `SwiftShader` in the report means no graphics card: frame times then say nothing.
+- Draw calls appear when the page has `window.__app.renderer` (three.js).
 
 ## Verify
 

@@ -5,7 +5,8 @@ two prompt pages in our words. Its desktop app and the pages for it are not copi
 
 The way: one picture of the character on a flat background, then one video per action starting from that
 picture, then frames taken out of it, background keyed away, all on one anchor. Picture and video models cost
-money: say the price first.
+money: say the price first. After an error, list the jobs before sending again: the first may have been made, and
+paid.
 
 ## The first picture
 
@@ -49,3 +50,23 @@ One action per clip, 4 seconds unless asked otherwise.
 All actions of one view start from the same picture. Compare hair, skin and equipment colours across clips.
 Mirroring moves the weapon to the other hand and flips marks, so make both directions when that matters. A loop
 asked for is only a goal: watch the clip. Then the raster checks of the main page.
+
+## Keying the background away
+
+`../scripts/key.py` is from [open-3d-skills](https://github.com/Moh4696/open-3d-skills) (abb53d2, 2026-11-30, MIT,
+`../LICENSE-OPEN3D.txt`), unchanged, and so is `../assets/alpha-video.js`. It is for a flat magenta, green or blue
+plate (not white), from a model or filmed. Needs numpy, opencv-python-headless, Pillow and ffmpeg.
+
+```bash
+python3 .claude/skills/create-game-assets/scripts/key.py clip.mp4 --png check/ --frame-list 0,40,80   # look first
+python3 .claude/skills/create-game-assets/scripts/key.py clip.mp4 --frames out/ --width 512 --step 2  # the frames
+python3 .claude/skills/create-game-assets/scripts/key.py clip.mp4 --stacked hero.mp4 --width 720      # video
+```
+
+- Video models drift the plate (pure magenta comes back pale pink), so the script measures it in every frame from
+  the border, and unmixes the edge pixels instead of leaving a tinted outline. The subject must stay off the top edge.
+- `--erode 1` for a thin outline that follows the figure. Holes in light parts: that colour is too near the key.
+- Look at the edges over a dark and a light ground, above all hair, fingers and thin things.
+- A moving figure over a web page with real transparency: `--stacked` (colour on top, matte below, plain H.264)
+  and `alpha-video.js`, which draws it on a canvas. VP9 alpha (`--webm`) does not play in Safari or on an iPhone.
+
