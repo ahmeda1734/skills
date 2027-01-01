@@ -8,7 +8,7 @@ description: Use when a site or app with logins, uploads, payments or an AI that
 From [affaan-m/ECC](https://github.com/affaan-m/ECC) (229a81a, 2027-01-01, MIT, `LICENSE-ECC.txt`): its security review,
 cloud checklist, outside audit, database migration and agent hardening pages, told shorter in our words. The database,
 upload and folder claims were tried here (PostgreSQL 16, sharp 0.35.6); two faults in their migration examples are put
-right.
+right. The page on the first hour comes from addyosmani/agent-skills, its source stands on it.
 
 ## Which page
 
@@ -19,6 +19,7 @@ right.
 | Looking at a site from outside, before or after it goes live | [site](references/site.md) |
 | Hosting, secrets, CI, file storage, backups | [cloud](references/cloud.md) |
 | A model that reads strangers' text and can act; a project folder from a stranger | [ai-tools](references/ai-tools.md) |
+| The hour it goes live and the days after: way back, log, alarms; deleting files by a computed path | [after](references/after.md) |
 
 ## What goes wrong most, and quietly
 

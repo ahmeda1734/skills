@@ -9,11 +9,20 @@ What the model writes, what it reads (pages, mail, documents, tool results, memo
 Three things together let that text carry data out: **private data + a stranger's text + a way out** (send, post, fetch an
 address). Take one away: the part that reads strangers gets no secrets or no way out, or a person sees each send.
 
+- Strangers write in more places than one thinks: customer messages, reviews, form fields, file names, calendar invites. How
+  their tricks look: [tricks](../../adding-skills/tricks.md).
+- Take out what people cannot see (comments, size-zero and invisible letters) before the model reads it. In a replay of 43
+  attacks found on GitHub the one model that obeyed some of them obeyed none after that
+  ([arXiv 2611.28763](https://arxiv.org/abs/2611.28763)).
+- Pictures and links in the model's answer: only from your own addresses. A picture loads without a click, and its address
+  can carry words of the chat to a stranger.
+
 ## At the tool, not in the prompt
 
 - A sentence in the prompt is advice. The rule is code that runs just before the act.
 - Read only by default; every write granted on its own. Delete, publish, send, pay, change keys: the tool checks who asks
-  and for which thing, and a person confirms.
+  and for which thing, and a person confirms. What they confirm is written by the program out of the real act (command,
+  target, amount), not told by the model.
 - A value that becomes a file name, key or command argument: a list of allowed characters and a length; run with an
   argument list, never a shell string, values after `--`.
 - An address the model chose: `https` only, no user:password in it, no private or local addresses, checked again on every

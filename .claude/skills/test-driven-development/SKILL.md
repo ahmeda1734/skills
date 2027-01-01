@@ -5,7 +5,8 @@ description: Use when implementing any feature or bugfix, before writing impleme
 
 # Test-Driven Development (TDD)
 
-> Local changes from obra/superpowers 7.1.0 (MIT): only the names of the other skills.
+> Local changes from obra/superpowers 7.1.0 (MIT): the names of the other skills, and in `writing-good-tests.md` the
+> section «Green came too easily».
 
 ## Overview
 
@@ -304,6 +305,7 @@ Before marking work complete:
 - [ ] Output pristine (no errors, warnings)
 - [ ] Tests use real code (mocks only if unavoidable)
 - [ ] Edge cases and errors covered
+- [ ] The diff made no check easier (`writing-good-tests.md`, «Green came too easily»)
 
 Can't check all boxes? You skipped TDD. Start over.
 

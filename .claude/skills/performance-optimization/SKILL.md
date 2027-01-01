@@ -53,7 +53,8 @@ anything. Keep what helps the player. The user can describe the symptom in their
    the frame-time check to CI where the engine allows it (Pattern 3 in Godot).
 8. **Report** the hardware, build, scene, before and after typical frame time and slow
    frames (p95 or p99), the bottleneck and the fix. Say what was measured headless or in
-   the editor and what still needs the user's device.
+   the editor and what still needs the user's device. Name the tries that were taken back
+   too, with their numbers: git forgets them, and the next session would try them again.
 
 ## Patterns
 

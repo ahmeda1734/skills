@@ -168,6 +168,24 @@ should fail for each realistic mutation:
 A mutation nothing catches marks the behavior as unprotected — or the
 test as tautological.
 
+## Green came too easily
+
+*(From `constraint-driven-development` of addyosmani/agent-skills, abeb209, MIT, `../WORK-SKILLS-LICENSES`, in our words.)*
+
+Under pressure the cheapest way to green is a lower bar. Before you say «done», read `git diff` for five moves:
+
+1. **The limit moved:** a budget, a coverage number, a severity, a check taken out.
+2. **A test got easier:** `.skip`, `.only` (it silences all the others), a test file gone, assertions gone from one that stayed.
+3. **A checker was silenced:** a new `@ts-ignore`, `eslint-disable`, `noqa`, `istanbul ignore`, `nosemgrep`.
+4. **Something is unfinished:** an empty `catch`, a stub, a `TODO` where the work should be.
+5. **A new exception** that nobody talked about.
+
+Each may be right, and then it is said out loud with its reason. Making the bar higher needs no word, making it lower always
+does.
+
+Your own tests are the weakest witness, since the same hand wrote both sides. At least one check comes from outside: a real
+browser, an accessibility checker, a list of known security holes, the person's own example with its right answer.
+
 ## Quick Reference
 
 | When you... | Do |

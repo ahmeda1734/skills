@@ -5,7 +5,7 @@ description: Use when encountering any bug, test failure, or unexpected behavior
 
 # Systematic Debugging
 
-> Local changes from obra/superpowers 7.1.0 (MIT): only the names of the other skills.
+> Local changes from obra/superpowers 7.1.0 (MIT): the names of the other skills, and `one-command.md` added.
 
 ## Overview
 
@@ -62,6 +62,7 @@ You MUST complete each phase before proceeding to the next.
    - What are the exact steps?
    - Does it happen every time?
    - If not reproducible → gather more data, don't guess
+   - Hard to catch, comes and goes, or worked before → [one-command.md](one-command.md)
 
 3. **Check Recent Changes**
    - What changed that could cause this?
@@ -146,7 +147,7 @@ You MUST complete each phase before proceeding to the next.
 
 **Scientific method:**
 
-1. **Form Single Hypothesis**
+1. **Form Single Hypothesis** (a stubborn bug: first three to five in order, then one at a time)
    - State clearly: "I think X is the root cause because Y"
    - Write it down
    - Be specific, not vague
@@ -280,6 +281,7 @@ If systematic investigation reveals issue is truly environmental, timing-depende
 
 These techniques are part of systematic debugging and available in this directory:
 
+- **`one-command.md`** - A command that fails because of this bug, before any theory; rare bugs, `git bisect`
 - **`root-cause-tracing.md`** - Trace bugs backward through call stack to find original trigger
 - **`defense-in-depth.md`** - Add validation at multiple layers after finding root cause
 - **`condition-based-waiting.md`** - Replace arbitrary timeouts with condition polling

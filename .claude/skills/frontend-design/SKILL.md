@@ -10,6 +10,9 @@ Anthropic's frontend-design (anthropics/skills, 719bc4d, Apache 2.0). Added by u
 the floor in numbers, a check for a finished page and Arabic right to left. Open it before writing UI code, and when
 asked to check or polish a page.
 
+[references/try-first.md](references/try-first.md), ours too: three looks on one page to choose from, or a page where a rule can
+be pressed. Open it when the person cannot say yet what they want to see.
+
 Approach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's. This client has already rejected proposals that felt cliché or templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to this brief, and take aesthetic risk if justified.
 
 ## Ground your designs in the subject matter

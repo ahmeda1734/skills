@@ -8,7 +8,7 @@ description: "Use when an idea is still vague and something new is about to be b
 > Local changes from obra/superpowers 7.1.0 (MIT): a narrower description, so that a game still starts with
 > `router` and a clear request is built without rounds of questions; no visual companion (a browser tab on the
 > computer), pictures are sent instead; the design goes into the game's own folder and the next step is a plan in
-> stages, as the root `CLAUDE.md` asks.
+> stages, as the root `CLAUDE.md` asks. `questions.md` is added.
 
 You are very good at building. You build what you believe your human
 partner wants, and that belief is usually thinner than it feels. This
@@ -142,7 +142,9 @@ neither the request nor the project answers it. Otherwise, state your
 call and your reason as a proposal they can correct, and move the work
 forward. Process steps are always your calls: writing things up, where
 files go, looking further, how to show something. Do them and say so.
-Ask one at a time. Use plain language, pitched just a little above where
+Ask one at a time; several decisions that do not hang on each other, an
+answer that sounds like a textbook, or an idea for a business:
+[questions.md](questions.md). Use plain language, pitched just a little above where
 your human partner is. Match their vocabulary; never use process jargon.
 You never need to quote this skill to your human partner.
 
