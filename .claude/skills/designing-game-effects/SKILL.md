@@ -86,6 +86,5 @@ Also wrong: near white for more than 12 frames, nothing left to see in the last 
 the person, or a helper they asked for, gets the pictures only.
 
 Shake and hit-stop are in `game-feel`. Photographic fire, hard-edged cartoon, giants, painted textures and
-combos: [looks](references/looks.md). For a Godot 4 project the program behind the source above builds
-Effekseer effects and films them, and makes video flipbooks for Unity too (needs an Apple-chip Mac or
-Windows): read all of it before it runs.
+combos: [looks](references/looks.md). For a Godot 4 or Unity project, or a sprite sheet made from a video
+clip, the program behind the source above: `effects-store` → `effekseer-vfx`.

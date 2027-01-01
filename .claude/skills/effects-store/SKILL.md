@@ -1,6 +1,6 @@
 ---
 name: effects-store
-description: Use when no other page has the wanted effect or movement - particles, GLSL, a head that follows the mouse, a machine taken apart, a film moved by scrolling, React motion, iPhone glass. Not for finished effects (`ready-3d-effects`) or designing a hit (`designing-game-effects`). Arabic - مخزن المؤثرات.
+description: Use when no other page has the wanted effect - particles, GLSL, a head following the mouse, a machine taken apart, a film moved by scrolling, React motion, iPhone glass, Godot or Unity VFX. Not for finished effects (`ready-3d-effects`) or designing a hit (`designing-game-effects`). Arabic - مخزن المؤثرات.
 ---
 
 # Effects store · مخزن المؤثرات
@@ -19,6 +19,7 @@ Kept for the day they are needed, as their makers wrote them. Open one row, noth
 | Buttons, windows, lists in React: tokens and rules first | [motion-foundations](motion-foundations/GUIDE.md) | `motion` package |
 | then the usual ones: press, stagger, page change, scroll | [motion-patterns](motion-patterns/GUIDE.md) | motion-foundations |
 | then drag, swipe, moving text, drawing lines, loaders | [motion-advanced](motion-advanced/GUIDE.md) | motion-foundations |
+| Hits, slashes, beams, explosions built as code for Godot 4 or Unity and filmed; a video clip made into a sprite sheet for any engine | [effekseer-vfx](effekseer-vfx/GUIDE.md) | Python, free; runs in a cloud session |
 | Apple's glass in a native iPhone app | [liquid-glass-design](liquid-glass-design/GUIDE.md) | Mac, Xcode |
 
 Each GUIDE begins with what was found when it came in. Versions and what stayed outside: `../adding-skills/log.md`.
