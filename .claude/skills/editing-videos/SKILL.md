@@ -1,12 +1,13 @@
 ---
 name: editing-videos
-description: Use when filmed video is to be cut, shortened, joined, turned upright, given captions, titles, music or better sound, or made ready for TikTok, Reels or Shorts. Not for films made wholly in code (`making-motion-graphics`, `lemo-opuscar`). Arabic - مونتاج، قص فيديو، كتابة وترجمة على الفيديو، ريلز، تحسين الصوت.
+description: Use when filmed video is to be cut, joined, turned upright, captioned, given titles, music, better sound or the colours of a video the person likes, or made ready for TikTok, Reels or Shorts. Not for films made wholly in code (`making-motion-graphics`, `lemo-opuscar`). Arabic - مونتاج، قص فيديو، كتابة على الفيديو، ريلز، صوت، ألوان.
 ---
 
 # Editing filmed video
 
 Own program, own words. What they know comes from ghost-editor (kurbaitaev, MIT), HyperFrames (HeyGen, Apache 2.0),
-motion-graphics-skills (Charlie Hills, MIT) and ffmpeg-skill (kajisho5, MIT), held against each other. Versions:
+motion-graphics-skills (Charlie Hills, MIT) and ffmpeg-skill (kajisho5, MIT), held against each other. The
+matching of a look is ECC's (`scripts/look/`, MIT, `LICENSE-ECC.txt`). Versions:
 `../adding-skills/log.md`; licences: `../VIDEO-SKILLS-LICENSES`.
 
 Somebody talks in most videos, and such a video is cut by its words. They become a text file, one line for each breath.
@@ -82,5 +83,6 @@ the program, with a test in `test_montage.py`.
 | Wanted | Where |
 |---|---|
 | moving titles, logo, numbers, cards | `making-motion-graphics`: its `.webm` has a clear background and goes over the film as a `+` line |
+| the colours and the pace of a video the person likes | [look](references/look.md), free |
 | one of the exact looks this session has a skill for | that skill |
 | following a face, green screen, a shaky picture, hiding a face or a number, two speakers, a bought voice | [programs](references/programs.md), with what each costs |

@@ -57,7 +57,7 @@ small change needs none.
 - **Dark, believable 3D** · مجسّم غامق: `building-believable-3d-in-code` 0.7. People, hands that hold, blood and cloth, few colours
 - **From above** · من فوگ: `baking-3d-sprites` 0.4. Units, buildings, nature, icons; a style learnt from a picture
 - **Pixel** · بكسل: `pixelfx` 2.8. 244 ready effects: fire, water, lightning, explosions, hits, weather. Its
-  section 5 is an advertisement of its maker: skip it
+  section 5 is an advertisement: skip it
 - **Light and mood of a scene** · إضاءة وجو: `game-visuals` 1.3
 - **Sheets of art** · رسومات وأيقونات: `create-game-assets` 3.2. Style guide, sprites, textures, icons, cut-outs
 - **Screens of a game** · شاشات اللعبة: `game-ui-ux` 2.7. Menus, health bars, small phones, safe edges
@@ -106,8 +106,8 @@ small change needs none.
 
 # Video and montage · فيديو ومونتاج
 
-- **Filmed video** · مونتاج: `editing-videos` 1.2. The best of a long talk, upright for TikTok and Reels, Arabic captions word
-  by word, pictures over the voice, clean sound
+- **Filmed video** · مونتاج: `editing-videos` 1.2. The best of a long talk, upright for Reels, Arabic captions word
+  by word, pictures over the voice, clean sound, a liked video's colours
 - **Motion graphics** · موشن جرافيك: `making-motion-graphics` 1.4. Titles, logo, charts, explainer, launch film, looping
   cover; 16 ready changes; MP4, GIF, or clear over a video; films a page
 - **A film in an art style** · فيلم قصير بستايل رسم: `lemo-opuscar` 0.6
