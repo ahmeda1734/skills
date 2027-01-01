@@ -19,7 +19,7 @@ Each skill stands once, under the work it serves. Open only what the step needs.
 4. **New step, new look.** This page and the skills already opened are still in the conversation.
 
 The number after a name is its price in thousands of tokens; all of them together cost 262. Asked to look through all the
-skills? This page is that look: open those that serve the task.
+skills? This page is that look.
 
 # Read at the start · بالبداية
 
@@ -96,7 +96,7 @@ small change needs none.
 
 # Websites and apps · مواقع وتطبيقات
 
-- **A look of its own** · تصميم مميز: `frontend-design` 2.3
+- **A look, made or checked** · تصميم وفحصه: `frontend-design` 2.3
 - **An app on the iPhone's home screen** · تطبيق بواجهة الآيفون: `apple-web-app` 1.5. Full screen, icon, safe edges
 
 # Computer programs · برامج الحاسبة
@@ -143,7 +143,7 @@ Ebitengine, LÖVE, pygame. Then read [engines](references/engines.md), and in
 
 # Care of the library · إدارة المكتبة
 
-- **Skills come in, or are updated, joined, sorted out** · إضافة وفحص ودمج: `adding-skills` 1.0. Closed until the person
+- **Skills are added, searched, updated, joined, sorted** · إضافة وفحص ودمج: `adding-skills` 1.0. Closed until the person
   brings skills or asks for it
 
 # House rules

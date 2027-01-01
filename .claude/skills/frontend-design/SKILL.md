@@ -1,10 +1,14 @@
 ---
 name: frontend-design
-description: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
+description: Use when a web page, app screen or dashboard is designed, reshaped, checked or polished - direction, type, colour, layout, motion, phone sizes, Arabic right to left. Not for game HUDs and menus (`game-ui-ux`). Arabic - تصميم واجهة أو صفحة، فحصها وتحسينها.
 license: Complete terms in LICENSE.txt
 ---
 
 # Frontend Design
+
+Anthropic's frontend-design (anthropics/skills, 719bc4d, Apache 2.0). Added by us: [references/floor.md](references/floor.md),
+the floor in numbers, a check for a finished page and Arabic right to left. Open it before writing UI code, and when
+asked to check or polish a page.
 
 Approach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's. This client has already rejected proposals that felt cliché or templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to this brief, and take aesthetic risk if justified.
 

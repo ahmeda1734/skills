@@ -49,7 +49,12 @@ nothing of what it looks at.
 - **A look over the whole library**, when the person asks or a new Claude family is out: `look .claude/skills`, `alike`,
   `tidy`, then read those that carry a sign.
 - **Something learnt in a project of ours** that a later one will need: it goes into the skill of that job, as a number,
-  a trap or a script. It becomes a new skill only when no skill has that job.
+  a trap or a script. It becomes a new skill only when no skill has that job. Three questions first: does it matter for
+  another task too, is it a missing rule or step and not just this task's fix, is it likely to happen again? A rule broken
+  a second time needs a check that fails (a line in `tidy`, a test, a script), not stronger words.
+- **No skill of ours has the job, and the person asks for one:** `DISABLE_TELEMETRY=1 npx skills find WORDS`, or the
+  ranking at skills.sh. In a cloud session that blocks skills.sh it ends in `SKILLS_SEARCH_FAILED`: search the web then.
+  What it lists comes in through the three stages, so `npx skills add` is not used here.
 
 ## Into `main`
 
