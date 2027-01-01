@@ -3,6 +3,8 @@
 From impeccable 4.13.22 (github.com/pbakaus/impeccable, 9675a0585, Apache 2.0, `../LICENSE-IMPECCABLE.txt`), rewritten
 shorter. Its program stayed outside: it downloads a compiled engine and runs it around every edit. The check of `ar-IQ`
 (Node 22, 2027-01-01) and the line on Arabic letter-spacing are ours.
+The three lines on changing numbers, nested corners and `transition` are from `make-interfaces-feel-better` of
+[affaan-m/ECC](https://github.com/affaan-m/ECC) (229a81a, MIT, `../LICENSE-ECC.txt`).
 
 ## How bold, by the kind of surface
 
@@ -29,6 +31,9 @@ and claims are added only after asking.
   before any script runs. `prefers-reduced-motion` drops the travel and keeps fades and colour. On hover move a child:
   an element that moves itself slides from under the pointer and flickers.
 - **Choice:** four options or fewer at one decision; one main action, one or two beside it.
+- **Numbers that change** (score, timer, price): `font-variant-numeric: tabular-nums`, or they jump as digits change.
+- **A rounded box in a rounded box,** close together: outer radius = inner radius + the padding between them.
+- **Transitions** name their properties; `transition: all` also moves what nobody meant to.
 
 ## More signs of a page nobody designed
 

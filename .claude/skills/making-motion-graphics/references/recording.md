@@ -25,6 +25,25 @@ python3 .claude/skills/making-motion-graphics/scripts/record.py URL out.mp4 --se
 - A page with video needs a server that answers Range requests, or every video holds one picture.
   `python3 -m http.server` does not; `scripts/serve.py FOLDER --port 8000` beside the script does.
 
+## Somebody using the page: taps, typing, scrolling
+
+`record.py` presses nothing. A walkthrough or a «how to use it» video is `scripts/walk.py`: a dot glides to each
+place, taps, types and scrolls, at 1080×1920 MP4, no sound. The idea and the pauses are from `ui-demo` of
+[affaan-m/ECC](https://github.com/affaan-m/ECC) (229a81a, 2027-01-01, MIT, `../LICENSE-ECC.txt`); the script is ours.
+
+```bash
+W=.claude/skills/making-motion-graphics/scripts/walk.py
+python3 $W URL out.mp4 "tap:#start" "type:علي" "tap:text=إرسال" "scroll:600" --check   # every step finds its place?
+python3 $W URL out.mp4 "tap:#start" "type:علي" "tap:text=إرسال" "scroll:600"           # then film
+```
+
+- Look at the page first and name what is there. A failed step lists what can be seen.
+- One story: where one starts, the one thing done, what came of it. Extra waits with `wait:2`.
+- A canvas game has no names to tap: `tap:@180,500`. No dragging.
+- Filmed in real time, so a heavy scene stutters here; `record.py` does not.
+- Whoever gets the video sees the screen: a test account and made-up names.
+- A laptop instead of a phone: `--size 1280x720 --dpr 1.5`.
+
 ## Reading a reel whose look the person wants
 
 ```bash

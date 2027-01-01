@@ -23,7 +23,7 @@ skills? This page is that look.
 
 # Read at the start · بالبداية
 
-Few, and worth reading before the work, whatever the work is. Take from each half the one whose line fits. A question or a
+Few, and worth reading before any work. Take from each half the one whose line fits. A question or a
 small change needs none.
 
 **The work in order** · ترتيب الشغل
@@ -114,13 +114,13 @@ small change needs none.
 
 # Ready 3D designs · تصاميم جاهزة 3D
 
-- **Models** · مجسّمات: `ready-3d-models` 1.2. 387 free: animals that move, vegetables, trees, flowers, rocks, ground,
+- **Models** · مجسّمات: `ready-3d-models` 1.2. 387 free: moving animals, vegetables, trees, flowers, rocks, ground,
   camp, boats
-- **Effects** · مؤثرات: `ready-3d-effects` 1.3: water in nine looks, snow, fireworks, smoke, blast, shield, slash, lightning. Your own: `designing-game-effects` 1.3
+- **Effects** · مؤثرات: `ready-3d-effects` 1.3: water in nine looks, snow, fireworks, smoke, blast, shield, slash, lightning. Your own: `designing-game-effects` 1.3. Neither has it: `effects-store` 0.4
 
 # 3D in the browser · ثري دي بالمتصفح
 
-For three.js. The scene first, the others when the work reaches them.
+For three.js. The scene first, others when the work reaches them.
 
 - **The scene** · المشهد: `threejs-scene-setup` 2.9. Camera, light, the loop, a black picture
 - **Things** · المجسّمات: `threejs-gltf-loading` 2.9 ready models, `threejs-geometry` 2.1 built in code, `threejs-animation` 1.3
@@ -137,7 +137,7 @@ For three.js. The scene first, the others when the work reaches them.
 
 # Store room: engines · المخزن
 
-Closed until the project itself is made in one of them: Godot, Unity, Unreal, Roblox, Phaser, PixiJS, Bevy, Defold,
+Closed until the project is made in one of them: Godot, Unity, Unreal, Roblox, Phaser, PixiJS, Bevy, Defold,
 Ebitengine, LÖVE, pygame. Then read [engines](references/engines.md), and in
 [the full table](references/routing-table.md) only the part of that engine.
 

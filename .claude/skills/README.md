@@ -115,6 +115,7 @@
 - **[مؤثرات](ready-3d-effects/README.md)** ([صفحة كلود](ready-3d-effects/SKILL.md))
   - [ماي بتسع أشكال](ready-3d-effects/README.md#ماي-بتسع-أشكال)، [ثلج](ready-3d-effects/README.md#ثلج)، [ألعاب نارية](ready-3d-effects/README.md#ألعاب-نارية)، [دخان](ready-3d-effects/README.md#دخان)
   - [ضربات اللعب](ready-3d-effects/README.md#ضربات-اللعب): انفجار، درع، ضربة سيف، برق، بوابة
+- **[مخزن المؤثرات](effects-store/SKILL.md):** ينفتح بس إذا المطلوب مو فوك: جزيئات، شيدرات، راس يتبع الماوس، تفكيك ماكنة ثلاثي الأبعاد، فيلم يمشي ويا السكرول، حركات React، زجاج الآيفون
 
 # ثري دي بالمتصفح
 
