@@ -37,6 +37,7 @@
     "godot-signals-groups": "name-only",
     "godot-tilemap": "name-only",
     "godot-ui-control": "name-only",
+    "going-live-safely": "name-only",
     "input-systems": "name-only",
     "itch-publish": "name-only",
     "lemo-opuscar": "name-only",
@@ -101,7 +102,8 @@
     "unreal-enhanced-input": "name-only",
     "unreal-niagara": "name-only",
     "unreal-packaging": "name-only",
-    "visual-novel": "name-only"
+    "visual-novel": "name-only",
+    "work-store": "name-only"
   },
   "hooks": {
     "SessionStart": [

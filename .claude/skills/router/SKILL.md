@@ -3,8 +3,7 @@ name: router
 description: >-
   Use when starting any task in this repository, game or not, and again when the step changes, before opening
   another skill. The library of all skills on one page: what to read at the start, then sections for sounds, look, words,
-  play, online, websites and apps, computer programs, video and montage, ready 3D designs, 3D in the browser and engines, each with its
-  styles and prices.
+  play, online, websites and apps, computer programs, video and montage, ready 3D designs, 3D in the browser and engines.
 ---
 
 # The library · مكتبة السكلز
@@ -18,13 +17,11 @@ Each skill stands once, under the work it serves. Open only what the step needs.
    opened when the work reaches them.
 4. **New step, new look.** This page and the skills already opened are still in the conversation.
 
-The number after a name is its price in thousands of tokens; all of them together cost 262. Asked to look through all the
-skills? This page is that look.
+After a name: its price in thousands of tokens. Asked to look through all skills? This page is that look.
 
 # Read at the start · بالبداية
 
-Few, and worth reading before any work. Take from each half the one whose line fits. A question or a
-small change needs none.
+Read before the work: from each half, the one line that fits. A question or a small change needs none.
 
 **The work in order** · ترتيب الشغل
 
@@ -56,8 +53,7 @@ small change needs none.
   roses, marks that stay, sweet-like buttons
 - **Dark, believable 3D** · مجسّم غامق: `building-believable-3d-in-code` 0.7. People, hands that hold, blood and cloth, few colours
 - **From above** · من فوگ: `baking-3d-sprites` 0.4. Units, buildings, nature, icons; a style learnt from a picture
-- **Pixel** · بكسل: `pixelfx` 2.8. 244 ready effects: fire, water, lightning, explosions, hits, weather. Its
-  section 5 is an advertisement: skip it
+- **Pixel** · بكسل: `pixelfx` 2.8. 244 ready effects: fire, water, lightning, explosions, hits, weather.
 - **Light and mood of a scene** · إضاءة وجو: `game-visuals` 1.3
 - **Sheets of art** · رسومات وأيقونات: `create-game-assets` 3.2. Style guide, sprites, textures, icons, cut-outs
 - **Screens of a game** · شاشات اللعبة: `game-ui-ux` 2.7. Menus, health bars, small phones, safe edges
@@ -87,22 +83,24 @@ small change needs none.
 
 # Smart solutions for every project · حلول ذكية لكل مشروع
 
-- **Parts that are built already** · جاهزة عدنا: `war/mafia-almahalla/CLAUDE.md` says where they are. Joining by QR code, hidden
-  roles with or without a referee, throwing with marks, a full-screen iPhone app, tests with pretend phones
+- **Parts built already** · جاهزة عدنا: `war/mafia-almahalla/CLAUDE.md` lists them: QR joining, hidden roles, throwing
+  with marks, full-screen iPhone app, pretend-phone tests
 - **Slow or stuttering** · بطيء ويعلّگ: `performance-optimization` 3.2
 - **Nothing gets lost** · حفظ التقدم: `save-systems` 2.8. Also the same save from two devices, daily gifts, a list of best scores
 - **A quick rough try** · تجربة سريعة: `prototype-fast` 1.7
 - **A whole game from a short wish** · لعبة كاملة: `game-loop` 1.7 in rounds, `game-jam` 2.4 against a deadline
+- **Shop jobs** · مخزن الشغل: `work-store` 0.2. Reordering stock, posting clips, writing a brand, answers from documents
 
 # Websites and apps · مواقع وتطبيقات
 
 - **A look, made or checked** · تصميم وفحصه: `frontend-design` 2.3
+- **Safe to put before people** · أمان الموقع: `going-live-safely` 0.5. Logins, uploads, database, payments, AI that acts
 - **An app on the iPhone's home screen** · تطبيق بواجهة الآيفون: `apple-web-app` 1.5. Full screen, icon, safe edges
 
 # Computer programs · برامج الحاسبة
 
-- **Windows** · ويندوز: `windows-programs` 0.7. One exe without installing, Arabic screens, copying files safely, finding the
-  person's own files, two PCs on one network, Defender and fonts, trying it on a real Windows, handing it over
+- **Windows** · ويندوز: `windows-programs` 0.7. One exe without installing, Arabic screens, safe copying, finding files, two PCs on
+  a network, Defender, fonts, a real Windows to try it, handing over
 
 # Video and montage · فيديو ومونتاج
 

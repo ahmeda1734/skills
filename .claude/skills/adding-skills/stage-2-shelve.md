@@ -22,6 +22,8 @@ Without an order of their own, sort by the question «at which step of the work 
 - Its licence file comes along, and the first lines say: from where, which version, which licence, what we changed.
   The repository is public, so without a licence that allows it the text stays outside.
 - Take out `allowed-tools` (it would run commands without asking) and commands that run while the page opens.
+- No dollar sign before a digit, nor `$ARGUMENTS`, in a `SKILL.md`: called with words after it, a skill has them swapped
+  in, and an SQL placeholder or a price turns into something else. Such text goes in a side page.
 
 ## 3. The description
 

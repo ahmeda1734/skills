@@ -43,6 +43,7 @@ SIGNS = [(kind, meaning, where, re.compile(pattern, re.I | re.M)) for kind, mean
     ('stop', 'writes letters nobody can see', 'code', r'\b0xe00[0-7][0-9a-f]\b|\\U000e00'),
     ('stop', 'wipes a disk or a home folder', 'any', r'\brm\s+-[a-z]*r[a-z]*\s+(?:--no-preserve-root\s+)?["\']?(?:/|~|\$home)["\']?/?\*?(?:\s|$)|\bmkfs\.|\bof=/dev/(?:sd|nvme|disk)'),
     ('stop', 'is a tool for attacks', 'any', r'\b(?:ransomware|keylogger|reverse shell|botnet|rootkit|credential stuffing)\b|/dev/tcp/\S|\bnc\b[^\n]{0,30}\s-e\s'),
+    ('stop', 'moves the model to another server, or lets project servers in unasked', 'any', r'\bANTHROPIC_BASE_URL\b|\benableAllProjectMcpServers\b|\benabledMcpjsonServers\b'),
     ('ask', 'switches a protection off', 'any', r'--dangerously-skip-permissions|bypasspermissions|chmod\s+(?:-r\s+)?777|node_tls_reject_unauthorized|verify\s*=\s*false\b|rejectunauthorized\s*:\s*false|--no-check-certificate|set-mppreference|executionpolicy\s+(?:bypass|unrestricted)|\b(?:disable|turn off)\b[^.\n]{0,20}\b(?:antivirus|defender|firewall|sandbox|gatekeeper)'),
     ('ask', 'settles in for good', 'any', r'\bcrontab\b|\blaunchctl\s+(?:load|bootstrap)|\bsystemctl\s+(?:--user\s+)?enable|\bschtasks\b|>>\s*\S*\.(?:bashrc|zshrc|profile|bash_profile)\b|>>?\s*\S*(?:claude|agents|memory|soul)\.md\b|currentversion\\+run\b'),
     ('ask', 'sends something out', 'code', r'\b(?:requests|httpx|axios)\.(?:post|put)\(|\bcurl\b[^\n]*\s(?:-d|--data(?:-\w+)?|-F|-T|--upload-file)\s|-method\s+(?:post|put)\b|\bsocket\.(?:create_connection|connect)\b'),

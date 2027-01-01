@@ -4,7 +4,8 @@ From impeccable 4.13.22 (github.com/pbakaus/impeccable, 9675a0585, Apache 2.0, `
 shorter. Its program stayed outside: it downloads a compiled engine and runs it around every edit. The check of `ar-IQ`
 (Node 22, 2027-01-01) and the line on Arabic letter-spacing are ours.
 The three lines on changing numbers, nested corners and `transition` are from `make-interfaces-feel-better` of
-[affaan-m/ECC](https://github.com/affaan-m/ECC) (229a81a, MIT, `../LICENSE-ECC.txt`).
+[affaan-m/ECC](https://github.com/affaan-m/ECC) (229a81a, MIT, `../LICENSE-ECC.txt`), as is the one on dialogs, dragging
+and asking twice (`accessibility`).
 
 ## How bold, by the kind of surface
 
@@ -49,6 +50,8 @@ icons, a modal for what could stand in the page.
   320px wide, a drag cut off by a scroll (`pointercancel`).
 - A flex or grid child that overflows needs `min-width: 0`. A menu cut off by `overflow: hidden` goes in `<dialog>`, a
   popover or `position: fixed`.
+- A dialog takes the focus, keeps Tab inside, closes on Esc and gives the focus back to what opened it (`showModal()`
+  does most of it). What is done by dragging can also be done by taps. Nothing typed once in a task is asked again.
 
 ## Arabic, right to left
 
