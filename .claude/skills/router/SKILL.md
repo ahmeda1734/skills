@@ -116,7 +116,7 @@ small change needs none.
 
 - **Models** · مجسّمات: `ready-3d-models` 1.2. 387 free: animals that move, vegetables, trees, flowers, rocks, ground,
   camp, boats
-- **Effects** · مؤثرات: `ready-3d-effects` 1.3: nine waters, snow, fireworks, smoke, blast, shield, slash, lightning. Your own: `designing-game-effects` 1.3
+- **Effects** · مؤثرات: `ready-3d-effects` 1.3: water in nine looks, snow, fireworks, smoke, blast, shield, slash, lightning. Your own: `designing-game-effects` 1.3
 
 # 3D in the browser · ثري دي بالمتصفح
 
